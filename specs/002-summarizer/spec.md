@@ -5,6 +5,16 @@
 **Status**: Draft  
 **Input**: User description: "Build Summarizer, an application which make a summary of long text. Users add long text to textarea and then the ai summarize all important stuffs. The user can indicate what source is used (transcript, tutorial, spec document,...) Users must be logged in"
 
+## Clarifications
+
+### Session 2025-02-21
+
+- Q: AI Service Integration Approach → A: External AI API with fallback (e.g., OpenAI, Anthropic, Claude) - Pay-per-use with provider redundancy
+- Q: User Authentication Method → A: Email/password + optional OAuth - Hybrid approach offering both options
+- Q: Summary Storage Duration → A: Permanent storage - Keep all summaries indefinitely
+- Q: Content Moderation Approach → A: No content filtering - Trust users completely
+- Q: Rate Limiting Strategy → A: Per-user rate limits - Fair usage quotas per user
+
 ## User Scenarios & Testing *(mandatory)*
 
 ### User Story 1 - User Authentication (Priority: P1)
@@ -76,26 +86,26 @@ Users must be able to view, save, and manage their previous summaries with searc
 
 ### Edge Cases
 
-- What happens when the AI service rate limits are exceeded?
+- What happens when the AI service rate limits are exceeded? - Per-user rate limits with fair usage quotas
 - How does system handle extremely long texts (100,000+ characters)?
 - What happens when user loses connection during summarization?
-- How does system handle inappropriate or harmful content in input text?
+- How does system handle inappropriate or harmful content in input text? - No content filtering approach, trust users completely
 - What happens when user session expires during summarization process?
 
 ## Requirements *(mandatory)*
 
 ### Functional Requirements
 
-- **FR-001**: System MUST allow users to register accounts with email and password
+- **FR-001**: System MUST allow users to register accounts with email/password and optional OAuth providers (Google, GitHub)
 - **FR-002**: System MUST authenticate users before allowing access to summarizer features  
 - **FR-003**: Users MUST be able to input text up to 100,000 characters in a textarea
 - **FR-004**: Users MUST be able to select source type from predefined options (transcript, tutorial, spec document, article, meeting notes, other)
-- **FR-005**: System MUST generate AI summaries using appropriate language models
+- **FR-005**: System MUST generate AI summaries using external AI APIs with provider fallback mechanisms
 - **FR-006**: System MUST provide real-time feedback during summarization processing
-- **FR-007**: Users MUST be able to save, view, and delete their summary history
+- **FR-007**: Users MUST be able to save, view, and delete their summary history with permanent storage
 - **FR-008**: System MUST provide search and filtering functionality for summary history
 - **FR-009**: System MUST handle errors gracefully with clear user feedback
-- **FR-010**: System MUST log all user actions for security and debugging
+- **FR-010**: System MUST log all user actions for security and debugging and enforce per-user rate limits
 
 ### Constitution Compliance Requirements
 
