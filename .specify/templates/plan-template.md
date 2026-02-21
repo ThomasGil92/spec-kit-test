@@ -31,7 +31,19 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+### Required Compliance Gates
+- [ ] **Next.js Latest**: Using latest stable Next.js version with App Router
+- [ ] **TypeScript Strict**: Strict mode enabled, no `any` types without justification
+- [ ] **Test Coverage**: 80% minimum coverage plan for business logic
+- [ ] **UI/UX Pro Max**: Design system and accessibility compliance plan
+- [ ] **Clean Architecture**: Backend follows Clean Architecture patterns
+- [ ] **Core Web Vitals**: Performance budget and monitoring plan (LCP < 2.5s)
+
+### Architecture Validation
+- [ ] Dependency inversion implemented correctly
+- [ ] Domain logic independent of frameworks
+- [ ] Testable without external infrastructure
+- [ ] Clear separation of concerns maintained
 
 ## Project Structure
 

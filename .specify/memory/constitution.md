@@ -1,50 +1,81 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report:
+- Version change: 0.0.0 → 1.0.0 (MAJOR - Complete constitution replacement with new principles)
+- Modified principles: All 5 placeholder principles replaced with specific requirements
+- Added sections: Technology Standards, Development Workflow
+- Removed sections: None (restructured from template placeholders)
+- Templates requiring updates: 
+  ✅ .specify/templates/plan-template.md (Updated Constitution Check section)
+  ✅ .specify/templates/spec-template.md (Added Constitution Compliance Requirements)
+  ✅ .specify/templates/tasks-template.md (Updated for Next.js, TypeScript, testing, architecture)
+- Follow-up TODOs: None
+-->
+
+# Spec Kit Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Next.js-First Development
+All web applications MUST use the latest stable version of Next.js. Framework features including SSR/SSG, App Router, and optimized bundling are mandatory unless explicitly waived for technical reasons.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. TypeScript Strict Mode
+All code MUST use TypeScript strict mode. No `any` types allowed without explicit justification and approval. Interface definitions are required for all data structures and API contracts.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Test-Driven Development (NON-NEGOTIABLE)
+80% test coverage minimum is required for all business logic. Unit tests are mandatory for all business logic, integration tests for service boundaries, and E2E tests for critical user journeys. Red-Green-Refactor cycle strictly enforced.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. UI/UX Excellence (Pro Max Standards)
+All user interfaces MUST follow UI/UX Pro Max standards including accessibility (WCAG 2.1 AA), responsive design, Core Web Vitals compliance, and professional design patterns. Component libraries and design systems are required.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Clean Architecture Mandate
+All backend and frontend systems MUST implement Clean Architecture principles with clear dependency inversion, domain-driven design, and hexagonal patterns. Business logic MUST be independent of frameworks and external infrastructure.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+### VI. Performance-First Development
+All applications MUST meet Core Web Vitals targets: LCP < 2.5s, FID < 100ms, CLS < 0.1. Performance budgets, monitoring, and optimization are required for all features.
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+## Technology Standards
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+### Frontend Requirements
+- **Framework**: Next.js latest stable version
+- **Language**: TypeScript strict mode
+- **Styling**: Tailwind CSS with design system and shadcn ui
+- **Testing**: Jest + React Testing Library + Playwright
+- **Performance**: Lighthouse CI with Core Web Vitals enforcement
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+### Backend Requirements
+- **Architecture**: Clean Architecture with hexagonal patterns
+- **Language**: TypeScript strict mode
+- **Testing**: 80% coverage minimum, unit tests for business logic
+- **Documentation**: OpenAPI/Swagger for all endpoints
+
+### Quality Gates
+- **Code Quality**: ESLint + Prettier + strict TypeScript
+- **Testing**: 80% coverage threshold, all business logic unit tested
+- **Performance**: Core Web Vitals monitoring and budgets
+- **Accessibility**: WCAG 2.1 AA compliance mandatory
+
+## Development Workflow
+
+### Code Review Requirements
+- All PRs MUST verify constitution compliance
+- Architecture patterns MUST be reviewed for adherence
+- Test coverage MUST meet 80% minimum
+- Performance impact MUST be assessed
+
+### Quality Assurance
+- Automated testing enforces coverage requirements
+- Performance testing validates Core Web Vitals
+- Accessibility testing ensures WCAG compliance
+- Architecture reviews validate Clean Architecture principles
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution supersedes all other practices and guidelines. Amendments require:
+- Documentation of proposed changes
+- Team review and approval
+- Migration plan for existing code
+- Version bump according to semantic versioning
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+All development MUST verify compliance with these principles. Complexity beyond these standards MUST be justified with documented business requirements. Use project-specific guidance for runtime development decisions while maintaining constitution adherence.
+
+**Version**: 1.0.0 | **Ratified**: 2025-02-21 | **Last Amended**: 2025-02-21

@@ -90,10 +90,19 @@
 - **FR-004**: System MUST [data requirement, e.g., "persist user preferences"]
 - **FR-005**: System MUST [behavior, e.g., "log all security events"]
 
+### Constitution Compliance Requirements
+
+- **FR-006**: System MUST use latest Next.js version with App Router architecture
+- **FR-007**: System MUST implement TypeScript strict mode with proper interface definitions
+- **FR-008**: System MUST achieve 80% test coverage for all business logic
+- **FR-009**: System MUST meet UI/UX Pro Max standards including WCAG 2.1 AA accessibility
+- **FR-010**: System MUST follow Clean Architecture patterns with dependency inversion
+- **FR-011**: System MUST meet Core Web Vitals targets (LCP < 2.5s, FID < 100ms, CLS < 0.1)
+
 *Example of marking unclear requirements:*
 
-- **FR-006**: System MUST authenticate users via [NEEDS CLARIFICATION: auth method not specified - email/password, SSO, OAuth?]
-- **FR-007**: System MUST retain user data for [NEEDS CLARIFICATION: retention period not specified]
+- **FR-012**: System MUST authenticate users via [NEEDS CLARIFICATION: auth method not specified - email/password, SSO, OAuth?]
+- **FR-013**: System MUST retain user data for [NEEDS CLARIFICATION: retention period not specified]
 
 ### Key Entities *(include if feature involves data)*
 
